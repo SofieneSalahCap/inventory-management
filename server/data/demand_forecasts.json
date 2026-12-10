@@ -6,7 +6,11 @@
     "current_demand": 300,
     "forecasted_demand": 450,
     "trend": "increasing",
-    "period": "Next 30 days"
+    "period": "Next 30 days",
+    "unit_cost": 42.5,
+    "current_stock": 180,
+    "supplier_name": "Apex Components",
+    "lead_time_days": 7
   },
   {
     "id": "2",
@@ -15,7 +19,11 @@
     "current_demand": 150,
     "forecasted_demand": 152,
     "trend": "stable",
-    "period": "Next 30 days"
+    "period": "Next 30 days",
+    "unit_cost": 68.0,
+    "current_stock": 120,
+    "supplier_name": "Northwind Bearings",
+    "lead_time_days": 14
   },
   {
     "id": "3",
@@ -24,7 +32,11 @@
     "current_demand": 500,
     "forecasted_demand": 600,
     "trend": "increasing",
-    "period": "Next 30 days"
+    "period": "Next 30 days",
+    "unit_cost": 18.75,
+    "current_stock": 350,
+    "supplier_name": "Thermoseal Ltd",
+    "lead_time_days": 10
   },
   {
     "id": "4",
@@ -33,7 +45,11 @@
     "current_demand": 50,
     "forecasted_demand": 35,
     "trend": "decreasing",
-    "period": "Next 30 days"
+    "period": "Next 30 days",
+    "unit_cost": 415.0,
+    "current_stock": 60,
+    "supplier_name": "Voltaic Drives",
+    "lead_time_days": 21
   },
   {
     "id": "5",
@@ -42,7 +58,11 @@
     "current_demand": 800,
     "forecasted_demand": 950,
     "trend": "increasing",
-    "period": "Next 30 days"
+    "period": "Next 30 days",
+    "unit_cost": 9.4,
+    "current_stock": 520,
+    "supplier_name": "ClearFlow Industrial",
+    "lead_time_days": 5
   },
   {
     "id": "6",
@@ -51,7 +71,11 @@
     "current_demand": 120,
     "forecasted_demand": 121,
     "trend": "stable",
-    "period": "Next 30 days"
+    "period": "Next 30 days",
+    "unit_cost": 127.0,
+    "current_stock": 95,
+    "supplier_name": "Pressure Dynamics",
+    "lead_time_days": 12
   },
   {
     "id": "7",
@@ -60,7 +84,11 @@
     "current_demand": 250,
     "forecasted_demand": 252,
     "trend": "stable",
-    "period": "Next 30 days"
+    "period": "Next 30 days",
+    "unit_cost": 31.2,
+    "current_stock": 260,
+    "supplier_name": "Sunrise Power",
+    "lead_time_days": 8
   },
   {
     "id": "8",
@@ -69,7 +97,11 @@
     "current_demand": 180,
     "forecasted_demand": 182,
     "trend": "stable",
-    "period": "Next 30 days"
+    "period": "Next 30 days",
+    "unit_cost": 22.6,
+    "current_stock": 140,
+    "supplier_name": "Sensortek",
+    "lead_time_days": 6
   },
   {
     "id": "9",
@@ -78,6 +110,10 @@
     "current_demand": 95,
     "forecasted_demand": 96,
     "trend": "stable",
-    "period": "Next 30 days"
+    "period": "Next 30 days",
+    "unit_cost": 189.0,
+    "current_stock": 70,
+    "supplier_name": "Logicore Systems",
+    "lead_time_days": 18
   }
 ]

@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -126,6 +127,58 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    },
+    submittedOrders: {
+      title: 'Submitted Restock Orders',
+      description: 'Restock orders placed from the Restocking page. These are not affected by the filters above.',
+      empty: 'No restock orders have been submitted yet.',
+      loadError: 'Failed to load restock orders',
+      days: '{count} days',
+      table: {
+        orderNumber: 'Order Number',
+        submitted: 'Submitted',
+        items: 'Items',
+        totalValue: 'Total Value',
+        leadTime: 'Delivery Lead Time',
+        expectedDelivery: 'Expected Delivery',
+        status: 'Status'
+      },
+      lineDetail: '{supplier} - {days} days lead time'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Choose a budget and get a recommended restock order based on forecasted demand shortfalls',
+    filtersNote: 'The global filters do not apply to this page. All items with a forecasted shortfall are considered.',
+    resetNote: 'Restock orders are held in server memory and reset when the server restarts.',
+    budget: 'Budget',
+    budgetLabel: 'Restocking budget',
+    allocated: 'Allocated',
+    remaining: 'Remaining',
+    itemsRecommended: 'Items Recommended',
+    recommendations: 'Recommended Restock',
+    orderLeadTime: 'Order lead time',
+    days: '{count} days',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    success: 'Order {orderNumber} placed. Expected lead time: {days} days.',
+    viewOrders: 'View submitted orders',
+    empty: 'No items can be recommended with the current budget.',
+    noShortfalls: 'No items have a forecasted shortfall.',
+    loadError: 'Failed to load demand forecasts',
+    submitError: 'Failed to place the restock order',
+    table: {
+      sku: 'SKU',
+      itemName: 'Item Name',
+      supplier: 'Supplier',
+      trend: 'Trend',
+      shortfall: 'Shortfall',
+      quantity: 'Qty to Order',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time (days)'
     }
   },
 
@@ -204,6 +257,7 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'
